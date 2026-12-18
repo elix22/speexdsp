@@ -35,3 +35,7 @@ speexdsp.pc
 stamp-*
 patches
 /m4
+
+# Sokol.NET: local build folders; libs/ is committed by CI only (git add -f)
+/build-*/
+/libs/
